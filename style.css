@@ -1,0 +1,36 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #000;
+  text-align: center;
+  margin: 0;
+  background: #f8f9fa;
+}
+
+.container { 
+  padding: 20px;
+}
+
+.container h1{
+  font-weight: 900;
+  font-size: 2rem;
+}
+
+#quote {
+  font-size: 1.25rem;
+  margin: 0;
+  padding: 10px 0;
+}
+
+#author {
+  font-size: 1rem;
+  color: #555;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+}
